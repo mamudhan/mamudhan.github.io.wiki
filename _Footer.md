@@ -1,1 +1,0 @@
-© 2019 - 2023 Copyright By  [ Amudhan Mohan](https://mamudhan.github.io/)  | All Rights Reserved.
